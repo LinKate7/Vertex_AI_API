@@ -1,0 +1,4 @@
+python-telegram-bot
+google-cloud-aiplatform
+python-dotenv
+youtube-transcript-api
